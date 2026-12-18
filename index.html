@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>好口貝特效參考</title>
+<style>
+:root{--bg:#fff;--ink:#1d1d1f;--mute:#6e6e73;--acc:#d9282f;--line:#e5e5ea;--chip:#f4f4f6}
+@media(prefers-color-scheme:dark){:root{--bg:#121214;--ink:#f2f2f4;--mute:#a1a1a8;--line:#2c2c30;--chip:#1e1e22}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+header{padding:16px 16px 8px;max-width:900px;margin:auto}
+h1{font-size:24px;margin:0 0 4px}
+.note{color:var(--mute);font-size:13px;margin:0}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:8px 16px;max-width:900px;margin:auto}
+.tabs button{flex:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:10px 14px;font-size:15px;cursor:pointer}
+.tabs button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.player{position:sticky;top:0;z-index:2;background:var(--bg);max-width:900px;margin:auto;padding:0 16px 8px}
+.frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
+.frame iframe,.frame>div{position:absolute;inset:0;width:100%;height:100%}
+main{max-width:900px;margin:auto;padding:0 16px 40px}
+h2{font-size:18px;margin:12px 0 0}
+.sub{color:var(--mute);font-size:13px;margin:0 0 4px}
+h3{font-size:14px;color:var(--mute);margin:16px 0 6px}
+.item{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 4px;color:var(--ink);font-size:15px;cursor:pointer}
+.item b{flex:none;color:var(--acc);min-width:52px;font-variant-numeric:tabular-nums}
+.item.now{background:var(--chip)}
+.yt{font-size:13px;color:var(--mute)}
+.yt a{color:var(--mute)}
+</style></head><body>
+<header><h1>好口貝特效參考</h1><p class="note">點時間，上方影片直接跳到那一秒。每支挑 6 個特效字、3 個特效素材、3 個畫面特效（不含字幕和業配段）。</p></header>
+<nav class="tabs" id="tabs"></nav>
+<div class="player"><div class="frame"><div id="yt"></div></div></div>
+<main id="list"></main>
+<script>
+const DATA=[{"title": "寶島漁很大外景", "sub": "沈文程、KID 一起出外景", "id": "skW_y5Ny8dY", "groups": [{"name": "特效字", "items": [[9, "0:09", "「真‧鐵人」標題字"], [147, "2:27", "「自信貌 超猛霹靂無敵炸裂技術」吐槽長句・位移"], [641, "10:41", "「訂飯店／訂餐廳／寫腳本／兩次放水」縮放連發列舉"], [957, "15:57", "「對著大自然的時候」逐字跳出"], [1073, "17:53", "顏文字「ヾ(o°ω°O)ノ゙」・位移"], [1963, "32:43", "「寶島漁很大」逐字打字效果"]]}, {"name": "特效素材", "items": [[374, "6:14", "青蛙打招呼迷因"], [799, "13:19", "速度線疊加"], [2010, "33:30", "彩帶綠幕去背"]]}, {"name": "畫面特效", "items": [[591, "9:51", "調色"], [948, "15:48", "馬賽克"], [1603, "26:43", "高斯模糊（連續使用）"]]}]}, {"title": "雲海營區露營", "sub": "帳篷差點變天燈", "id": "zxtpslNJ2SA", "groups": [{"name": "特效字", "items": [[20, "0:20", "「我不要!!!」吐槽字・位移"], [44, "0:44", "「wwwwwww」笑聲字"], [128, "2:08", "「我要當老師」逐字縮放＋淡入彈出"], [616, "10:16", "「我們幹嘛露營 (悔不當初)」括號內心話"], [682, "11:22", "「露營大???」逐字打字效果"], [756, "12:36", "「第二屆口貝生火大賽／打火石篇」段落標題"]]}, {"name": "特效素材", "items": [[370, "6:10", "松岡修造 NEVER GIVE UP 迷因"], [658, "10:58", "空拍炫砲轉場"], [1476, "24:36", "煙霧爆炸綠幕去背"]]}, {"name": "畫面特效", "items": [[246, "4:06", "高斯模糊"], [1627, "27:07", "調色"], [1819, "30:19", "馬賽克"]]}]}, {"title": "關島野馬敞篷跑車", "sub": "關島自駕・唐吉訶德", "id": "lFGm0dxLuac", "groups": [{"name": "特效字", "items": [[0, "0:00", "「前情提要」＋「無敵海景」開場字"], [250, "4:10", "「(總共有3間大家可以慢慢挖) ROSS OUTLET」資訊字"], [395, "6:35", "「驚為天人」錯位排列"], [960, "16:00", "「Coming!」英文跳字"], [1148, "19:08", "「對↘派↗眼↘屁↗」聲調字"], [1931, "32:11", "「(掀起蓋頭來)」括號內心話"]]}, {"name": "特效素材", "items": [[1097, "18:17", "Oh my god! Wow! 迷因"], [1764, "29:24", "「You Died」綠幕"], [1781, "29:41", "爆炸綠幕"]]}, {"name": "畫面特效", "items": [[936, "15:36", "鏡頭重構"], [1336, "22:16", "高斯模糊＋調色"], [1411, "23:31", "馬賽克"]]}]}, {"title": "台中總站夜市", "sub": "夜市牛排・射氣球", "id": "Z3WQMIGgWK8", "groups": [{"name": "特效字", "items": [[177, "2:57", "「厚」單字縮放彈出"], [323, "5:23", "「難怪會剉」吐槽字・位移"], [410, "6:50", "「究極の選擇」日綜風標題＋底框"], [632, "10:32", "「老派約會」錯位排列"], [1272, "21:12", "「戦闘開始」＋「三重狙神摩洛小哥」遊戲風標題"], [1391, "23:11", "「你先給我吃十盤臭豆腐再來說」吐槽長句"]]}, {"name": "特效素材", "items": [[312, "5:12", "火山爆發影片（誇飾）"], [642, "10:42", "VHS 復古雜訊"], [1312, "21:52", "煙火綠幕去背"]]}, {"name": "畫面特效", "items": [[213, "3:33", "電影寬螢幕遮幅＋模糊調色"], [707, "11:47", "調色"], [1455, "24:15", "高斯模糊（連續使用）"]]}]}];
+let cur=0,player=null,ready=false,pending=null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function tabs(){document.getElementById('tabs').innerHTML=DATA.map((v,i)=>`<button class="${i==cur?'on':''}" data-i="${i}">${esc(v.title)}</button>`).join('')}
+function list(){const v=DATA[cur];document.getElementById('list').innerHTML=`<h2>${esc(v.title)}</h2><p class="sub">${esc(v.sub)}</p><p class="yt"><a href="https://youtu.be/${v.id}" target="_blank" rel="noopener">在 YouTube 開啟</a></p>`+v.groups.map(g=>`<h3>${g.name}</h3>`+g.items.map(([s,t,d])=>`<button class="item" data-s="${s}"><b>${t}</b><span>${esc(d)}</span></button>`).join('')).join('')}
+function show(i){cur=i;tabs();list();if(ready){player.cueVideoById(DATA[i].id)}try{localStorage.setItem('fxTab',i)}catch(e){}}
+function jump(s,el){document.querySelectorAll('.item.now').forEach(x=>x.classList.remove('now'));el.classList.add('now');
+ if(!ready){pending=s;return}
+ const vid=DATA[cur].id;const d=player.getVideoData&&player.getVideoData();
+ if(!d||d.video_id!==vid){player.loadVideoById({videoId:vid,startSeconds:s})}else{player.seekTo(s,true);player.playVideo()}
+ window.scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+document.getElementById('list').addEventListener('click',e=>{const b=e.target.closest('.item');if(b)jump(+b.dataset.s,b)});
+try{const t=+localStorage.getItem('fxTab');if(t>=0&&t<DATA.length)cur=t}catch(e){}
+tabs();list();
+window.onYouTubeIframeAPIReady=function(){player=new YT.Player('yt',{videoId:DATA[cur].id,playerVars:{playsinline:1,rel:0,modestbranding:1},events:{onReady:()=>{ready=true;if(pending!==null){player.seekTo(pending,true);player.playVideo();pending=null}}}})};
+const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.body.appendChild(s);
+</script>
+</body></html>
